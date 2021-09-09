@@ -10,4 +10,7 @@ Reportes e informes de los productos que más se vendieron (por barrio). Almacen
 |4|Generar las cuentas de usuario para actores tales como: clientes, domiciliarios, tenderos, etc.
 |5|Reportar los productos más vendidos por cada barrio.
 
+**CLIENTE:** Andrés Felipe Correcha Meneses.
+
+**INGENIERA:** Anna Maria Sanchez Rojas
 
