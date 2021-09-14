@@ -3,6 +3,7 @@
 **Objeto:** Aplicación para gestionar quien pidió el domicilio, que se pidió, de donde se realizó el domicilio.
 Reportes e informes de los productos que más se vendieron (por barrio). Almacenar la información.
 **Requisitos**
+
 | Código| Descripción |
 |-------------------------|--------------------------------|
 |1|Realizar el diseño lógico de la Base de Datos que permitirá almacenar la información.
