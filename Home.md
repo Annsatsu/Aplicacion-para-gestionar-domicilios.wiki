@@ -2,6 +2,7 @@
 
 **Objeto:** Aplicación para gestionar quien pidió el domicilio, que se pidió, de donde se realizó el domicilio.
 Reportes e informes de los productos que más se vendieron (por barrio). Almacenar la información.
+
 **Requisitos**
 
 | Código| Descripción |
