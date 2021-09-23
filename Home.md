@@ -10,7 +10,7 @@ Reportes e informes de los productos que más se vendieron (por barrio). Almacen
 |1|Realizar el diseño lógico de la Base de Datos que permitirá almacenar la información.
 |2|Crear todos los productos ofertados por las tiendas con todas sus características (nombre, marca, precio, cantidad).
 |3|Definir los tipos de usuario y los permisos respectivos para cada uno.
-|4|Generar las cuentas de usuario para actores tales como: clientes, domiciliarios, tenderos, etc.
+|4|Generar las cuentas de usuario para actores tales como: gerente y administrador.
 |5|Reportar los productos más vendidos por cada barrio.
 
 **CLIENTE:** Andrés Felipe Correcha Meneses.
