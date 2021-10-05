@@ -1,3 +1,3 @@
 * [Home](Home)
 * [Requerimientos](Requerimientos)
-* [Casos de uso](Caso-de-usos)
+* [Casos de uso](Caso-de-uso)
