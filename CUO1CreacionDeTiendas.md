@@ -1,10 +1,10 @@
-### Creación de tiendas
+### Creación de tienda
 
 | Campo| Información|
 | -----| ---- |
 | Autor | Anna Sanchez - 02/10/2021 |
-| Nombre | Sectorizar tiendas |
-| Descripción | Se debe sectorizar las tiendas con una dirección y un barrio de la ciudad de Bogotá |
+| Nombre | Creación de la tienda |
+| Descripción | Crear una tienda |
 | Datos entrada| Dirección, barrio |
 | Datos salida| N/A |
 | Actor | Usuario gerente |
