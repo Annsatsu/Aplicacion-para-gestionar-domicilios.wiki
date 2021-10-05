@@ -4,8 +4,8 @@
 | -----| ---- |
 | Autor | Anna Sanchez - 02/10/2021 |
 | Nombre | Creación de la tienda |
-| Descripción | Crear una tienda |
-| Datos entrada| Dirección, barrio |
+| Descripción | Crear una tienda con la siguiente información: nombre, dirección, nombre del barrio |
+| Datos entrada| Nombre, dirección, nombre del barrio |
 | Datos salida| N/A |
 | Actor | Usuario gerente |
 | Requerimiento  base  | RQ02 |
@@ -17,16 +17,16 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Digita los datos |  |
-| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que las fechas sean mayores a hoy|
-| | 5. Persistir la información, y devolver mensaje de éxito |
-| | 6. Mostrar en pantalla el mensaje de éxito |
+| 1. Digita los datos pedidos |  |
+| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos sean validos y no estén vacíos  |
+| | 4. Validar que la dirección sea valida|
+| | 5. Persistir la información y devolver un mensaje de éxito |
+| | 6. Mostrar en pantalla el mensaje de éxito y la información guardada|
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de almacenar|
+| 3. Los datos no son vacíos | 3.1. No almaceno la información  |
+|  | 3.2. Mostrar un mensaje en pantalla "Datos vacíos"|
+|  | 3.3. Volver a la pantalla de "Tienda"|
