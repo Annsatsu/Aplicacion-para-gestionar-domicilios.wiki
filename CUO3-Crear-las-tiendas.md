@@ -11,7 +11,7 @@
 | Requerimiento  base  | RQ04 |
 | Precondiciones  | Usuario gerente autenticado |
 | Postcondiciones | Regresar a la pantalla de inicio |
-| Mockup| |
+| Mockup| ![crear tienda](https://user-images.githubusercontent.com/90293283/137828232-d3dc5199-05ab-4a2c-9392-b2a7609e2fbb.png) |
 
 ## Flujo
 
@@ -21,7 +21,7 @@
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos sean validos y no estén vacíos  |
 | | 4. Validar que la dirección sea valida|
 | | 5. Persistir la información y devolver un mensaje de éxito |
-| | 6. Mostrar en pantalla el mensaje de éxito y la información guardada|
+| | 6. Mostrar en pantalla el mensaje de éxito y la información guardada |
 
 ## Excepciones
 
@@ -29,4 +29,4 @@
 | -----| ---- |
 | 3. Los datos no son vacíos | 3.1. No almaceno la información  |
 |  | 3.2. Mostrar un mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de "Tienda"|
+|  | 3.3. Volver a la pantalla de "Crear tienda"|
