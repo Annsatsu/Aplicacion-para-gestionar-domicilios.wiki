@@ -1,4 +1,4 @@
 | Código | Nombre corto | Prioridad |
 | ------ | ------------ | --------- |
-| [CU01](CUO1-Creación-de-tiendas) | Creación de las tiendas | Alta |
-| [CU02](CUO2-Creación-de-productos) | Creación de los productos | Alta |
+| [CU01](CUO1-Crear-las-tiendas) | Crear las tiendas | Alta |
+| [CU02](CUO2-Crear-los-productos) | Crear los productos | Alta |
