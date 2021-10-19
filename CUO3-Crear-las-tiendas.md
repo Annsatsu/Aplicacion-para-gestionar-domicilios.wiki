@@ -1,16 +1,16 @@
-### Creación de tienda
+### Crear las tiendas
 
 | Campo| Información|
 | -----| ---- |
 | Autor | Anna Sanchez - 02/10/2021 |
-| Nombre | Creación de la tienda |
-| Descripción | Crear una tienda con la siguiente información: nombre, dirección, nombre del barrio |
-| Datos entrada| Nombre, dirección, nombre del barrio |
+| Nombre | Crear la tienda |
+| Descripción | El usuario gerente podrá crear una tienda con la siguiente información: nombre, dirección, nombre del barrio. Al guardar se debe mostrar una ventana emergente con el siguiente mensaje: "Tienda creada exitosamente" |
+| Datos entrada| Nombre de la tienda, dirección, nombre del barrio |
 | Datos salida| N/A |
 | Actor | Usuario gerente |
-| Requerimiento  base  | RQ02 |
-| Precondiciones  | N/A|
-| Postcondiciones | N/A |
+| Requerimiento  base  | RQ04 |
+| Precondiciones  | Usuario gerente autenticado |
+| Postcondiciones | Regresar a la pantalla de inicio |
 | Mockup| |
 
 ## Flujo
