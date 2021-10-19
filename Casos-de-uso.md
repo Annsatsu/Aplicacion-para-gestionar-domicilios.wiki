@@ -4,3 +4,4 @@
 | [CU02](CUO2-Crear-usuario-gerente) | Crear usuario gerente | Alta |
 | [CU03](CUO3-Autenticar-el-usuario-gerente) | Autenticar el usuario gerente | Alta |
 | [CU04](CUO4-Crear-las-tiendas) | Crear las tiendas | Alta |
+| [CU05](CUO5-Crear-los-productos) | Crear los productos | Alta |
