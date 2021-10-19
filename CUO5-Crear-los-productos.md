@@ -4,7 +4,7 @@
 | -----| ---- |
 | Autor | Anna Sanchez - 02/10/2021 |
 | Nombre | Crear los productos |
-| Descripción | El usuario gerente podrá crear los productos que tendrán cada tienda con la siguiente información: nombre, peso, referencia, precio. Al guardar se debe mostrar una ventana emergente con el siguiente mensaje: "Producto creado exitosamente" y la información del producto que se creo |
+| Descripción | El usuario gerente podrá crear los productos que tendrán cada tienda con la siguiente información: nombre, peso, referencia, precio. Al guardar se debe mostrar una ventana emergente con el siguiente mensaje: "Producto creado exitosamente" y la información del producto que se creo. Cada producto se asocia a una tienda |
 | Datos entrada| Nombre del producto, peso, referencia, precio |
 | Datos salida| N/A |
 | Actor | Usuario gerente |
