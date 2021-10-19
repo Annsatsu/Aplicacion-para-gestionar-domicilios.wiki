@@ -11,7 +11,7 @@
 | Requerimiento  base  | RQ05 |
 | Precondiciones  | Usuario gerente autenticado |
 | Postcondiciones | Regresar a la pantalla de inicio |
-| Mockup|  |
+| Mockup| ![producto](https://user-images.githubusercontent.com/90293283/137999100-4baa524f-8e55-49b2-a326-90f6caec553c.png) |
 
 ## Flujo
 
