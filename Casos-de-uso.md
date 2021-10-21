@@ -1,6 +1,6 @@
 | Código | Nombre corto | Prioridad |
 | ------ | ------------ | --------- |
-| [CU01](CUO1-Crear-usuario-administrador) | Crear usuario administrador | Alta |
+| CU01 | Crear usuario administrador | Baja |
 | [CU02](CUO2-Crear-usuario-gerente) | Crear usuario gerente | Alta |
 | [CU03](CUO3-Autenticar-el-usuario-gerente) | Autenticar el usuario gerente | Alta |
 | [CU04](CUO4-Crear-tienda) | Crear tienda | Alta |
