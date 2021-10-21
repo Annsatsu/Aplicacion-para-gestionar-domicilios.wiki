@@ -3,8 +3,8 @@
 * [Requerimientos](Requerimientos)
 * [Casos de uso](Casos-de-uso)
 #### Diseño
-* [Modelo conceptual](Modelo_conceptual)
-* [Diagrama de clases](Diagrama_De_Clases)
+* Modelo conceptual
+* Diagrama de clases
 * Plan de pruebas
 * Modelo persistencia
 * Mapa de navegación
