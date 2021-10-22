@@ -1,1 +1,2 @@
-![modeloconcep](https://user-images.githubusercontent.com/90293283/138382915-4a7efbd2-fd86-4a50-82e3-428b06d5b897.png)
+![modeloconcep](https://user-images.githubusercontent.com/90293283/138383032-5d283532-c703-4f91-b5c7-f03f967e8051.png)
+
