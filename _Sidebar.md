@@ -3,7 +3,7 @@
 * [Requerimientos](Requerimientos)
 * [Casos de uso](Casos-de-uso)
 #### Diseño
-* Modelo conceptual
+* [Modelo conceptual](Modelo-conceptual)
 * Diagrama de clases
 * Plan de pruebas
 * Modelo persistencia
