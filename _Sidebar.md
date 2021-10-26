@@ -6,7 +6,7 @@
 * [Modelo conceptual](Modelo-conceptual)
 * Diagrama de clases
 * Plan de pruebas
-* Modelo persistencia
+* [Modelo persistencia](Modelo-persistencia)
 * Mapa de navegación
 #### Construcción
 * URL Entrega
