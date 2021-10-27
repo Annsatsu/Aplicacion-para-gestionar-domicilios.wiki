@@ -27,6 +27,7 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos son vacíos | 3.1. El usuario no existe |
-|  | 3.2. Mostrar un mensaje en pantalla "Datos incorrectos"|
-|  | 3.3. Volver a la pantalla de "Ingresar"|
+| 1. Los datos son vacíos | 1.1 No almacena la información |
+| 2. Los caracteres de la contraseña debe ser mayor a 9 | 2.1. Muestra un mensaje "Ingrese una contraseña valida" |
+|  | 2.2. Mostrar un mensaje en pantalla "Datos incorrectos"|
+|  | 2.3. Volver a la pantalla de "Ingresar"|
