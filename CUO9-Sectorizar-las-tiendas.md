@@ -19,7 +19,7 @@
 | -----| ---- |
 | 1. Elegir la tienda para ser sectorizada |  |
 | 2. Digitar un barrio y hacer click sobre botón "Asignar"| 3. Validar que los datos sean validos y no estén vacíos |
-| | 4. Persistir la información y devolver un mensaje de éxito |
+| | 4. Persistir la información y devolver un mensaje "Guardado" |
 | | 5. Mostrar en pantalla el mensaje de éxito y la información guardada |
 
 ## Excepciones
