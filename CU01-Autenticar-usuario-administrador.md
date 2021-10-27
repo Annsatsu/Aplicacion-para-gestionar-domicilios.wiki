@@ -27,6 +27,6 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos | 3.1. El usuario no existe |
+| 3. Los datos son vacíos | 3.1. El usuario no existe |
 |  | 3.2. Mostrar un mensaje en pantalla "Datos incorrectos"|
 |  | 3.3. Volver a la pantalla de "Ingresar"|
