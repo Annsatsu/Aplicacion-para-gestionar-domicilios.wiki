@@ -7,7 +7,8 @@
 | CU05 | Editar tienda | Baja |
 | CU06 | Eliminar tienda | Baja |
 | [CU07](CUO7-Crear-producto) | Crear producto | Alta |
-| CU08 | Editar tienda | Baja |
+| CU08 | Editar producto | Baja |
+| CU09 | Eliminar producto | Baja |
 | [CU09](CUO9-Sectorizar-las-tiendas) | Sectorizar las tiendas | Alta |
 | [CU10](CU10-Realizar-informe-de-pedido) | Realizar informe de pedido | Alta |
 
