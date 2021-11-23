@@ -9,7 +9,7 @@
 | [CU07](CUO7-Crear-producto) | Crear producto | Alta |
 | CU08 | Editar producto | Baja |
 | CU09 | Eliminar producto | Baja |
-| [CU09](CUO9-Sectorizar-las-tiendas) | Sectorizar las tiendas | Alta |
-| [CU10](CU10-Realizar-informe-de-pedido) | Realizar informe de pedido | Alta |
+| [CU10](CU10-Sectorizar-las-tiendas) | Sectorizar las tiendas | Alta |
+| [CU11](CU11-Realizar-informe-de-pedido) | Realizar informe de pedido | Alta |
 
 ![general](https://user-images.githubusercontent.com/90293283/138378992-b5c2e814-4f93-4c9f-8731-a75b5bf6eb73.png)
