@@ -1,5 +1,5 @@
 
-[Requerimientos oficiales.pdf](https://github.com/Annsatsu/Aplicacion-para-gestionar-domicilios/files/7393527/Requerimientos.oficiales.pdf)
+[Requerimientos oficiales FINAL.pdf](https://github.com/Annsatsu/Aplicacion-para-gestionar-domicilios/files/7591543/Requerimientos.oficiales.FINAL.pdf)
 
 **_Requerimientos_**
 
