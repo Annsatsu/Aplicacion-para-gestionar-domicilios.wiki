@@ -2,6 +2,7 @@ El programa requiere archivos binarios para su funcionamiento y almacenamiento d
 
 
 **Tienda:**
+* id
 * nombre
 * direccion
 * nombreBarrio
@@ -11,3 +12,13 @@ El programa requiere archivos binarios para su funcionamiento y almacenamiento d
 * peso
 * precio
 * referencia
+
+**Domicilios:**
+* nombreCliente
+* numeroFactura
+* idTienda
+
+**Usuario:**
+* usuario
+* contraseña
+* tipoUsuario
