@@ -1,2 +1,1 @@
-
-[acta de entrega.pdf](https://github.com/Annsatsu/Aplicacion-para-gestionar-domicilios/files/7591558/acta.de.entrega.pdf)
+[acta de entrega firmado.pdf](https://github.com/Annsatsu/Aplicacion-para-gestionar-domicilios/files/7605474/acta.de.entrega.firmado.pdf)
